@@ -2,15 +2,17 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Dollywood Christmas Itinerary</title>
 <style>
   :root { --bg:#0f172a; --card:#1e293b; --accent:#f59e0b; --text:#f1f5f9; --muted:#94a3b8; }
   * { box-sizing:border-box; margin:0; padding:0; }
   body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
   .container { max-width:820px; margin:0 auto; padding:24px 16px 64px; }
-  h1 { color:var(--accent); font-size:1.8rem; margin-bottom:4px; }
-  .subtitle { color:var(--muted); margin-bottom:28px; }
+  .banner { background:linear-gradient(135deg,#7c2d12 0%,#b45309 40%,#f59e0b 70%,#fde68a 100%); border-radius:16px; padding:36px 24px; margin-bottom:28px; text-align:center; box-shadow:0 8px 24px rgba(0,0,0,0.4); }
+  .banner h1 { color:#0f172a; font-size:2rem; margin-bottom:6px; text-shadow:0 1px 2px rgba(255,255,255,0.3); }
+  .banner .subtitle { color:#0f172a; font-weight:600; margin-bottom:0; }
+  .banner .tagline { color:#0f172a; font-size:0.95rem; margin-top:8px; opacity:0.85; }
   nav { background:var(--card); border-radius:12px; padding:16px; margin-bottom:28px; position:sticky; top:0; z-index:10; }
   nav ul { list-style:none; display:flex; flex-wrap:wrap; gap:8px; }
   nav a { color:var(--accent); text-decoration:none; font-size:0.9rem; padding:6px 10px; border-radius:6px; background:#0f172a; }
@@ -27,12 +29,22 @@
   .tag { display:inline-block; background:#334155; color:#fbbf24; font-size:0.75rem; padding:2px 8px; border-radius:999px; margin-right:4px; }
   .btn { display:inline-block; background:var(--accent); color:#0f172a; font-weight:bold; text-decoration:none; padding:12px 20px; border-radius:8px; margin:8px 0; }
   .btn:hover { background:#fbbf24; }
+  .map-embed { width:100%; height:320px; border:0; border-radius:12px; margin-top:12px; }
+  .store-links { display:flex; flex-wrap:wrap; gap:12px; margin:12px 0; }
+  .store-links a { text-decoration:none; }
+  .store-badge { display:inline-flex; align-items:center; gap:8px; background:#0f172a; color:var(--text); padding:10px 16px; border-radius:10px; font-weight:600; font-size:0.9rem; border:1px solid #334155; transition:background 0.2s; }
+  .store-badge:hover { background:#334155; }
+  .store-badge .small { display:block; font-size:0.7rem; font-weight:400; color:var(--muted); }
 </style>
 </head>
 <body>
 <div class="container">
-<h1>Dollywood Christmas Itinerary</h1>
-<p class="subtitle">Monday, December 28, 2026 &middot; Pigeon Forge, Tennessee</p>
+
+<div class="banner">
+  <h1>Dollywood Christmas</h1>
+  <p class="subtitle">Monday, December 28, 2026 &middot; Pigeon Forge, Tennessee</p>
+  <p class="tagline">Itineraries, light show schedule, and park hacks for the whole family</p>
+</div>
 
 <nav>
 <ul>
@@ -55,6 +67,7 @@
 <li>Park address: 2700 Dollywood Parks Boulevard, Pigeon Forge, Tennessee 37863</li>
 <li class="tip">Leave the condo by 8:15 AM to beat security lines and rope drop at 9:00 AM.</li>
 </ul>
+ iframe src="https://www.google.com/maps?q=2700+Dollywood+Parks+Boulevard,+Pigeon+Forge,+TN+37863&output=embed" class="map-embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Dollywood location map"></iframe>
 </section>
 
 <section id="coaster-first">
@@ -145,10 +158,14 @@
 
 <section id="app">
 <h2>Download the Dollywood App</h2>
+<p>The official Dollywood Parks & Resorts app, free on both platforms:</p>
+<div class="store-links">
+<a href="https://apps.apple.com/us/app/dollywood-parks-resorts/id1192778193" target="_blank" rel="noreferrer"><span class="store-badge">&#63743; App Store<span class="small">iPhone &middot; iOS 17.6 or later</span></span></a>
+<a href="https://play.google.com/store/apps/details?id=com.dollywood.parkguide" target="_blank" rel="noreferrer"><span class="store-badge">&#9654; Google Play<span class="small">Android &middot; 500K+ downloads</span></span></a>
+</div>
 <ul>
-<li>iPhone: App Store &mdash; search "Dollywood"</li>
-<li>Android: Google Play &mdash; search "Dollywood"</li>
 <li>Includes GPS map, live wait times, show schedules, menus, digital wallet tickets</li>
+<li>Sign in with your My Dollywood Account to link tickets and passes</li>
 </ul>
 </section>
 
